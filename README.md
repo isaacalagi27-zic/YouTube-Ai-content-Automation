@@ -44,7 +44,15 @@ Google Gemini is connected to the AI Agent as its language model.
 
 ## 📸 Project Demonstration
 
-Screenshots and a demonstration video will be added here to show the workflow, form submission, AI-generated results, and automated email delivery.
+### 1. Workflow Overview
+
+![YouTube AI Automation Workflow](Screenshot(99).png)
+
+
+
+### 2. Generated Email Output
+![AI Generated YouTube Content](Screenshot(100).png)
+
 
 ## Skills Demonstrated
 
