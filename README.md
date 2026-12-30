@@ -46,12 +46,12 @@ Google Gemini is connected to the AI Agent as its language model.
 
 ### 1. Workflow Overview
 
-![YouTube AI Automation Workflow](Screenshot(99).png)
+![Screenshot(99).png](Screenshot(99).png)
 
 
 
 ### 2. Generated Email Output
-![AI Generated YouTube Content](Screenshot(100).png)
+![Screenshot(100).png](Screenshot(100).png)
 
 
 ## Skills Demonstrated
